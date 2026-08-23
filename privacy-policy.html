@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | ReaderMind</title>
+  <meta name="description" content="ReaderMind's Privacy Policy — how we collect, use, and protect your information when you use the ReaderMind app." />
+  <meta name="robots" content="index, follow" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Set theme before paint to avoid a flash of the wrong theme -->
+  <script>
+    (function () {
+      var stored = localStorage.getItem('readermind-theme');
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', stored || (prefersDark ? 'dark' : 'light'));
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Reading progress bar -->
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill"></div>
+  </div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container">
+      <a href="#" class="brand" aria-label="ReaderMind — Home">
+        <svg class="mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M16 8c-2.5-2-6-3-9-2v16c3-1 6.5 0 9 2 2.5-2 6-3 9-2V6c-3-1-6.5 0-9 2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M16 8v16" stroke="currentColor" stroke-width="1.6"/>
+        </svg>
+        ReaderMind
+      </a>
+      <div class="header-right">
+        <!-- This will link to the homepage once it exists -->
+        <a href="index.html" class="home-link">Back to Home</a>
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v2M12 19.5v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2.5 12h2M19.5 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= INTRO ================= -->
+    <section class="policy-hero">
+      <div class="container">
+        <span class="eyebrow">Legal</span>
+        <h1>Privacy Policy</h1>
+        <div class="policy-meta">
+          <span class="meta-item mono">Last updated: <span>[Insert Date]</span></span>
+          <span class="meta-item mono">Applies to: <span>ReaderMind mobile app</span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BODY: TOC + CONTENT ================= -->
+    <div class="container">
+      <div class="policy-body">
+
+        <!-- Desktop sticky sidebar TOC -->
+        <nav class="toc" aria-label="Table of contents">
+          <h4>On this page</h4>
+          <ul>
+            <li><a href="#introduction">1. Introduction</a></li>
+            <li><a href="#information-we-collect">2. Information We Collect</a></li>
+            <li><a href="#how-we-use">3. How We Use Your Information</a></li>
+            <li><a href="#third-party">4. Third-Party Services</a></li>
+            <li><a href="#security">5. Security of Your Information</a></li>
+            <li><a href="#retention">6. Data Retention</a></li>
+            <li><a href="#children">7. Children's Privacy</a></li>
+            <li><a href="#changes">8. Changes to This Policy</a></li>
+            <li><a href="#contact">9. Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <div class="policy-content">
+
+          <!-- Mobile accordion TOC -->
+          <details class="mobile-toc">
+            <summary>
+              On this page
+              <svg class="chev" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <ul>
+              <li><a href="#introduction">1. Introduction</a></li>
+              <li><a href="#information-we-collect">2. Information We Collect</a></li>
+              <li><a href="#how-we-use">3. How We Use Your Information</a></li>
+              <li><a href="#third-party">4. Third-Party Services</a></li>
+              <li><a href="#security">5. Security of Your Information</a></li>
+              <li><a href="#retention">6. Data Retention</a></li>
+              <li><a href="#children">7. Children's Privacy</a></li>
+              <li><a href="#changes">8. Changes to This Policy</a></li>
+              <li><a href="#contact">9. Contact Us</a></li>
+            </ul>
+          </details>
+
+          <article class="section-content">
+
+            <section class="policy-section" id="introduction">
+              <h2><span class="section-num">01</span>Introduction</h2>
+              <p>
+                Welcome to ReaderMind ("we," "our," or "us"). We are committed to protecting your
+                privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard
+                your information when you use the ReaderMind mobile application (the "App").
+                Please read this privacy policy carefully. If you do not agree with the terms of
+                this privacy policy, please do not access the application.
+              </p>
+            </section>
+
+            <section class="policy-section" id="information-we-collect">
+              <h2><span class="section-num">02</span>Information We Collect</h2>
+              <p>We may collect information about you in a variety of ways. The information we may collect via the App includes:</p>
+
+              <h3>Personal Data</h3>
+              <p>When you register for an account, we may collect identifiable information such as:</p>
+              <ul>
+                <li>Email address</li>
+                <li>Name or username</li>
+                <li>Password (stored securely via our authentication provider)</li>
+              </ul>
+
+              <h3>Derivative Data and Device Information</h3>
+              <p>Our servers automatically collect information when you access the App, such as:</p>
+              <ul>
+                <li>Device ID, model, and manufacturer</li>
+                <li>Operating system version</li>
+                <li>App usage and interaction metrics</li>
+              </ul>
+
+              <h3>Financial Data</h3>
+              <p>
+                We offer in-app purchases and subscriptions. We do not process or store your
+                payment details (like credit card numbers). All payment processing is handled
+                securely by Apple (App Store) or Google (Google Play Store) and managed via our
+                third-party provider, RevenueCat.
+              </p>
+
+              <h3>User Content</h3>
+              <p>
+                Data you generate while using ReaderMind, such as your reading tracking, progress,
+                book preferences, highlights, or custom notes, may be stored locally on your device
+                or synchronized to our secure cloud backend.
+              </p>
+            </section>
+
+            <section class="policy-section" id="how-we-use">
+              <h2><span class="section-num">03</span>How We Use Your Information</h2>
+              <p>Having accurate information about you permits us to provide you with a smooth, efficient, and customized experience. Specifically, we may use information collected about you via the App to:</p>
+              <ul>
+                <li>Create and manage your account.</li>
+                <li>Sync your reading progress and data across multiple devices.</li>
+                <li>Process and manage subscriptions and purchases.</li>
+                <li>Deliver personalized text-to-speech or notification features.</li>
+                <li>Analyze usage and trends to improve the App's experience.</li>
+                <li>Send you technical notices, updates, security alerts, and support messages.</li>
+              </ul>
+            </section>
+
+            <section class="policy-section" id="third-party">
+              <h2><span class="section-num">04</span>Third-Party Services</h2>
+              <p>We may share your information with third-party service providers that perform services for us or on our behalf. The third-party services we use include:</p>
+              <ul>
+                <li><strong>Supabase</strong> — for secure database management, user authentication, and cloud data synchronization.</li>
+                <li><strong>RevenueCat</strong> — for managing in-app purchases and subscriptions.</li>
+                <li><strong>Apple / Google</strong> — for platform-specific app distribution and native payment processing.</li>
+              </ul>
+              <p>These third parties have their own privacy policies addressing how they use such information. We encourage you to read their privacy policies.</p>
+            </section>
+
+            <section class="policy-section" id="security">
+              <h2><span class="section-num">05</span>Security of Your Information</h2>
+              <p>
+                We use administrative, technical, and physical security measures to help protect
+                your personal information. While we have taken reasonable steps to secure the
+                personal information you provide to us, please be aware that despite our efforts,
+                no security measures are perfect or impenetrable, and no method of data
+                transmission can be guaranteed against any interception or other type of misuse.
+              </p>
+            </section>
+
+            <section class="policy-section" id="retention">
+              <h2><span class="section-num">06</span>Data Retention</h2>
+              <p>
+                We will retain your personal information only for as long as is necessary for the
+                purposes set out in this Privacy Policy. You can request to delete your account and
+                associated data directly within the app or by contacting us.
+              </p>
+            </section>
+
+            <section class="policy-section" id="children">
+              <h2><span class="section-num">07</span>Children's Privacy</h2>
+              <p>
+                The App is not intended for children under the age of 13. We do not knowingly
+                solicit information from or market to children under the age of 13. If we learn
+                that we have collected personal information from a child under age 13 without
+                verification of parental consent, we will delete that information as quickly as
+                possible.
+              </p>
+            </section>
+
+            <section class="policy-section" id="changes">
+              <h2><span class="section-num">08</span>Changes to This Privacy Policy</h2>
+              <p>
+                We may update this Privacy Policy from time to time in order to reflect, for
+                example, changes to our practices or for other operational, legal, or regulatory
+                reasons. We will alert you about any changes by updating the "Last Updated" date of
+                this Privacy Policy.
+              </p>
+              <div class="callout">
+                <strong>Tip:</strong> Bookmark this page and check back occasionally, especially before a major app update.
+              </div>
+            </section>
+
+            <section class="policy-section" id="contact">
+              <h2><span class="section-num">09</span>Contact Us</h2>
+              <p>If you have questions or comments about this Privacy Policy, please contact us at:</p>
+
+              <div class="contact-card">
+                <div class="contact-row">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M4 20c0-4 3.5-6 8-6s8 2 8 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                  <span class="placeholder-tag">[Insert Your Name/Company Name]</span>
+                </div>
+                <div class="contact-row">
+                  <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                  <span class="placeholder-tag">[Insert Contact Email]</span>
+                </div>
+                <div class="contact-row">
+                  <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.5 2.5 4 5.8 4 9s-1.5 6.5-4 9c-2.5-2.5-4-5.8-4-9s1.5-6.5 4-9z" stroke="currentColor" stroke-width="1.6"/></svg>
+                  <span class="placeholder-tag">[Insert Website/Support Link (Optional)]</span>
+                </div>
+              </div>
+            </section>
+
+          </article>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="current-year">2026</span> ReaderMind. All rights reserved.</p>
+      <a href="#" class="back-top-link">
+        Back to top
+        <svg viewBox="0 0 16 16" fill="none"><path d="M8 13V3M3 7l5-5 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
