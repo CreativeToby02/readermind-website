@@ -9,6 +9,7 @@
     content="ReaderMind is a reading companion app that tracks your progress, saves highlights, and syncs across devices — so you actually remember what you read. Get it on Google Play." />
   <meta name="robots" content="index, follow" />
 
+  <link rel="icon" type="image/png" href="assets/read.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -38,11 +39,7 @@
   <header class="site-header">
     <div class="container">
       <a href="index.html" class="brand" aria-label="ReaderMind — Home">
-        <svg class="mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M16 8c-2.5-2-6-3-9-2v16c3-1 6.5 0 9 2 2.5-2 6-3 9-2V6c-3-1-6.5 0-9 2z" stroke="currentColor"
-            stroke-width="1.6" stroke-linejoin="round" />
-          <path d="M16 8v16" stroke="currentColor" stroke-width="1.6" />
-        </svg>
+        <img src="assets/read.png" alt="ReaderMind Logo" class="mark" />
         ReaderMind
       </a>
       <div class="header-right">
@@ -323,7 +320,10 @@
   <footer class="site-footer">
     <div class="container">
       <p>&copy; <span id="current-year">2026</span> ReaderMind. All rights reserved.</p>
-      <a href="privacy-policy.html" class="back-top-link">Privacy Policy</a>
+      <div style="display: flex; gap: 1.5rem; flex-wrap: wrap;">
+        <a href="privacy-policy.html" class="back-top-link">Privacy Policy</a>
+        <a href="delete-account.html" class="back-top-link">Delete Account</a>
+      </div>
     </div>
   </footer>
 

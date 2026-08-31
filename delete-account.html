@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Account | ReaderMind</title>
+  <meta name="description"
+    content="Instructions on how to request the permanent deletion of your ReaderMind account and associated data." />
+  <meta name="robots" content="index, follow" />
+
+  <link rel="icon" type="image/png" href="assets/read.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Set theme before paint to avoid a flash of the wrong theme -->
+  <script>
+    (function () {
+      var stored = localStorage.getItem('readermind-theme');
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', stored || (prefersDark ? 'dark' : 'light'));
+    })();
+  </script>
+</head>
+
+<body>
+
+  <!-- Reading progress bar -->
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill"></div>
+  </div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand" aria-label="ReaderMind — Home">
+        <img src="assets/read.png" alt="ReaderMind Logo" class="mark" />
+        ReaderMind
+      </a>
+      <div class="header-right">
+        <a href="index.html" class="home-link">Back to Home</a>
+        <a href="privacy-policy.html" class="nav-link">Privacy Policy</a>
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" stroke="currentColor" stroke-width="1.6"
+              stroke-linejoin="round" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.6" />
+            <path
+              d="M12 2.5v2M12 19.5v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2.5 12h2M19.5 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+              stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= INTRO ================= -->
+    <section class="policy-hero">
+      <div class="container">
+        <span class="eyebrow">Account Settings &amp; Data</span>
+        <h1>Delete Your ReaderMind Account</h1>
+        <p class="lead" style="max-width: 620px; margin-top: 0.8rem; margin-bottom: 0;">
+          If you would like to permanently delete your ReaderMind account and associated data, follow the steps below.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <div class="container" style="padding-top: 3rem; padding-bottom: 5rem;">
+      <div style="max-width: var(--content-width); margin: 0 auto;">
+
+        <article class="section-content">
+
+          <!-- Section 1: How to request account deletion -->
+          <section class="policy-section" id="how-to-request">
+            <h2><span class="section-num">01</span>How to request account deletion</h2>
+            <p>To request permanent deletion of your account and data, please complete the following steps:</p>
+            <ul>
+              <li>
+                Send an email to
+                <a href="mailto:readermind.support@gmail.com?subject=Delete%20My%20ReaderMind%20Account"
+                  style="text-decoration: underline; font-weight: 600;">readermind.support@gmail.com</a>
+                using the email address associated with your ReaderMind account.
+              </li>
+              <li>
+                Set the email Subject line to: <strong>Delete My ReaderMind Account</strong>
+              </li>
+              <li>
+                In the body of your email, confirm that you want your ReaderMind account and all associated data permanently deleted.
+              </li>
+            </ul>
+
+            <div style="margin-top: 1.5rem;">
+              <a href="mailto:readermind.support@gmail.com?subject=Delete%20My%20ReaderMind%20Account" class="btn btn-primary" aria-label="Email support to request account deletion">
+                <svg viewBox="0 0 24 24" fill="none" width="18" height="18">
+                  <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6" />
+                  <path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                </svg>
+                Email Support
+              </a>
+            </div>
+          </section>
+
+          <!-- Section 2: What will be deleted -->
+          <section class="policy-section" id="what-will-be-deleted">
+            <h2><span class="section-num">02</span>What will be deleted</h2>
+            <p>Upon processing your deletion request, the following data will be permanently removed from our active databases:</p>
+            <ul>
+              <li>Account and profile information</li>
+              <li>Saved notes</li>
+              <li>Saved quotes</li>
+              <li>Focus session records</li>
+              <li>Other account-associated data</li>
+            </ul>
+          </section>
+
+          <!-- Section 3: Data that may be retained -->
+          <section class="policy-section" id="data-retained">
+            <h2><span class="section-num">03</span>Data that may be retained</h2>
+            <p>
+              Some information may be retained when required by law or for legitimate security, fraud-prevention, or legal purposes. Any retained data will only be kept for as long as necessary.
+            </p>
+          </section>
+
+          <!-- Section 4: Processing time & Warning -->
+          <section class="policy-section" id="processing-time" style="border-bottom: none; padding-bottom: 0; margin-bottom: 0;">
+            <h2><span class="section-num">04</span>Processing time</h2>
+            <p>
+              Deletion requests will be processed within <strong>7 days</strong>.
+            </p>
+            <div class="callout">
+              <strong>Notice:</strong> Account deletion is permanent and cannot be undone once completed.
+            </div>
+          </section>
+
+        </article>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="current-year">2026</span> ReaderMind. All rights reserved.</p>
+      <div style="display: flex; gap: 1.5rem; flex-wrap: wrap;">
+        <a href="index.html" class="back-top-link">Home</a>
+        <a href="privacy-policy.html" class="back-top-link">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
