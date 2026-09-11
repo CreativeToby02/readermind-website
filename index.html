@@ -87,35 +87,32 @@
         </div>
 
         <div class="hero-visual reveal">
-          <!--
-            This is a CSS-built mockup, not a real screenshot — swap it out
-            for an actual app screenshot before launch (see README).
-          -->
-          <div class="phone">
-            <div class="phone-screen">
-              <div class="mock-reading">
-                <div class="mock-top">
-                  <span class="mock-chip">CH. 04 · 62%</span>
-                  <span class="mock-progress-ring" aria-hidden="true"></span>
-                </div>
-                <div class="mock-lines">
-                  <span></span>
-                  <span></span>
-                  <span class="short"></span>
-                  <span></span>
-                  <span class="highlight"></span>
-                  <span></span>
-                  <span class="short"></span>
-                  <span></span>
-                  <span></span>
-                  <span class="short"></span>
-                </div>
-                <div class="mock-bottom-bar">
-                  <span class="mock-dot active"></span>
-                  <span class="mock-dot"></span>
-                  <span class="mock-dot"></span>
-                  <span class="mock-dot"></span>
-                </div>
+          <div class="phone-wrap">
+            <div class="phone-glow"></div>
+            <div class="phone-mockup">
+              <div class="phone-camera"></div>
+              <div class="phone-btn-power"></div>
+              <div class="phone-btn-vol"></div>
+              <div class="phone-screen">
+                <img src="assets/home_image.png" alt="ReaderMind Library Dashboard Screenshot" loading="eager" />
+                <div class="phone-glare"></div>
+              </div>
+            </div>
+
+            <!-- Floating feature badges -->
+            <div class="hero-badge badge-1">
+              <div class="badge-icon">📚</div>
+              <div class="badge-text">
+                <strong>My Library</strong>
+                <span>Track &amp; organize books</span>
+              </div>
+            </div>
+
+            <div class="hero-badge badge-2">
+              <div class="badge-icon">⚡</div>
+              <div class="badge-text">
+                <strong>Focus Mode</strong>
+                <span>Timed reading sessions</span>
               </div>
             </div>
           </div>
@@ -216,83 +213,74 @@
           <span class="eyebrow">Design</span>
           <h2>Calm, focused, and easy on the eyes</h2>
           <p>
-            A clean interface designed to stay out of the way of the actual reading — with a
-            true dark mode for low-light sessions. The screens below are representative
-            mockups; replace them with real app screenshots before launch.
+            A clean interface designed to stay out of the way of your actual reading — built for seamless progress tracking, notes, and focused sessions.
           </p>
         </div>
 
-        <div class="showcase-row reveal">
-          <div>
-            <div class="phone">
-              <div class="phone-screen">
-                <div class="mock-library">
-                  <div class="mock-heading">Your Library</div>
-                  <div class="mock-shelf">
-                    <div class="mock-cover c1"></div>
-                    <div class="mock-cover"></div>
-                    <div class="mock-cover c2"></div>
-                    <div class="mock-cover"></div>
-                    <div class="mock-cover c1"></div>
-                    <div class="mock-cover"></div>
-                  </div>
+        <div class="showcase-grid reveal">
+          <div class="showcase-card">
+            <div class="phone-wrap">
+              <div class="phone-mockup">
+                <div class="phone-camera"></div>
+                <div class="phone-screen">
+                  <img src="assets/allbooks_image.png" alt="ReaderMind All Books View" loading="lazy" />
+                  <div class="phone-glare"></div>
                 </div>
               </div>
             </div>
-            <p class="showcase-caption">Library</p>
+            <div class="showcase-info">
+              <h3>All Books Shelf</h3>
+              <p>Grid view of all your digital books with page counts and reading state.</p>
+            </div>
           </div>
 
-          <div>
-            <div class="phone is-featured">
-              <div class="phone-screen">
-                <div class="mock-reading">
-                  <div class="mock-top">
-                    <span class="mock-chip">CH. 09 · 84%</span>
-                    <span class="mock-progress-ring" aria-hidden="true"></span>
-                  </div>
-                  <div class="mock-lines">
-                    <span></span>
-                    <span class="short"></span>
-                    <span></span>
-                    <span class="highlight"></span>
-                    <span></span>
-                    <span></span>
-                    <span class="short"></span>
-                    <span></span>
-                  </div>
-                  <div class="mock-bottom-bar">
-                    <span class="mock-dot"></span>
-                    <span class="mock-dot active"></span>
-                    <span class="mock-dot"></span>
-                    <span class="mock-dot"></span>
-                  </div>
+          <div class="showcase-card is-featured">
+            <div class="phone-wrap">
+              <div class="phone-glow"></div>
+              <div class="phone-mockup">
+                <div class="phone-camera"></div>
+                <div class="phone-screen">
+                  <img src="assets/home_image.png" alt="ReaderMind Home Library View" loading="lazy" />
+                  <div class="phone-glare"></div>
                 </div>
               </div>
             </div>
-            <p class="showcase-caption">Reading view</p>
+            <div class="showcase-info">
+              <h3>Home Dashboard</h3>
+              <p>Continue reading right where you left off with progress percentage bars.</p>
+            </div>
           </div>
 
-          <div>
-            <div class="phone">
-              <div class="phone-screen">
-                <div class="mock-highlights">
-                  <div class="mock-heading" style="padding: 0 0 0.2rem;">Highlights</div>
-                  <div class="mock-highlight-card">
-                    <div class="hl-line"></div>
-                    <div class="hl-line"></div>
-                  </div>
-                  <div class="mock-highlight-card">
-                    <div class="hl-line"></div>
-                    <div class="hl-line"></div>
-                    <div class="hl-line"></div>
-                  </div>
-                  <div class="mock-highlight-card">
-                    <div class="hl-line"></div>
-                  </div>
+          <div class="showcase-card">
+            <div class="phone-wrap">
+              <div class="phone-mockup">
+                <div class="phone-camera"></div>
+                <div class="phone-screen">
+                  <img src="assets/focus_image.png" alt="ReaderMind Focus Mode View" loading="lazy" />
+                  <div class="phone-glare"></div>
                 </div>
               </div>
             </div>
-            <p class="showcase-caption">Highlights</p>
+            <div class="showcase-info">
+              <h3>Focus Sessions</h3>
+              <p>Distraction-free timer, soundscapes, and focus stats to build a reading habit.</p>
+            </div>
+          </div>
+
+          <div class="showcase-card">
+            <div class="phone-wrap">
+              <div class="phone-mockup">
+                <div class="phone-camera"></div>
+                <div class="phone-screen">
+                  <img src="assets/note_image.png" alt="ReaderMind Notes and Quotes View" loading="lazy" />
+                  <div class="phone-glare"></div>
+                </div>
+              </div>
+            </div>
+            <div class="showcase-info">
+              <h3>Notes &amp; Quotes</h3>
+              <p>Keep your key takeaways, book quotes, and personal notes organized.</p>
+            </div>
           </div>
         </div>
       </div>
